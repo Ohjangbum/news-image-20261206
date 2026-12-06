@@ -1,223 +1,204 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>World News — Sunday, 6 December 2026</title>
+<title>The Global Herald — Sunday, 6 December 2026</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 1024px; height: 1024px; }
-  body { background: #f8f6ec; color: #161616;
-         font-family: 'Liberation Serif', 'Noto Serif', 'DejaVu Serif', Georgia, serif; }
-  .sheet { width: 1024px; height: 1024px; padding: 12px 32px 10px; }
-
-  .nameplate { text-align: center; font-size: 72px; font-weight: 700;
-               letter-spacing: 9px; line-height: 1; }
-  .dateline { display: flex; justify-content: space-between;
-              border-top: 3px solid #161616; border-bottom: 1px solid #161616;
-              margin-top: 8px; padding: 7px 2px; font-size: 14px; letter-spacing: 2px; }
-  .dateline strong { font-size: 16px; letter-spacing: 1px; }
-
-  .tag { color: #a81f18; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; }
-  h1 { font-size: 42px; line-height: 1.1; margin-top: 7px; }
-  h2 { font-size: 21px; line-height: 1.18; margin-top: 4px; }
-  p { font-size: 16px; line-height: 1.35; margin-top: 6px; color: #232323; }
-
-  .top { display: flex; gap: 24px; padding: 11px 0 10px;
-         border-bottom: 1px solid #161616; }
-  .top .words { flex: 1; }
-  .top .words p { font-size: 18px; }
-  .top .art { width: 150px; flex-shrink: 0; align-self: center; }
-
-  .four { display: grid; grid-template-columns: 1fr 1fr; }
-  .item { display: flex; gap: 12px; padding: 11px 0 9px;
-          border-bottom: 1px solid #b6b3a6; }
-  .item:nth-child(odd) { padding-right: 15px; border-right: 1px solid #b6b3a6; }
-  .item:nth-child(even) { padding-left: 15px; }
-  .item .pic { width: 54px; flex-shrink: 0; padding-top: 3px; }
-  .item p { font-size: 15px; }
-
-  .band { display: flex; gap: 15px; align-items: center; padding: 11px 0 10px;
-          border-bottom: 2px solid #161616; }
-  .band .pic { width: 60px; flex-shrink: 0; }
-  .band h2 { font-size: 25px; }
-  .band p { font-size: 16px; }
-
-  .lower { display: grid; grid-template-columns: 1fr 1fr; padding: 10px 0 9px;
-           border-bottom: 1px solid #161616; }
-  .lower .cell { display: flex; gap: 12px; }
-  .lower .cell:first-child { padding-right: 15px; border-right: 1px solid #b6b3a6; }
-  .lower .cell:last-child { padding-left: 15px; }
-  .lower .pic { width: 50px; flex-shrink: 0; padding-top: 3px; }
-  .lower p { font-size: 15px; }
-
-  .short { padding: 8px 0 7px; font-size: 15.5px; line-height: 1.5; }
-  .short b { color: #a81f18; letter-spacing: 1.5px; }
-  .short i { font-style: normal; font-weight: 700; }
-
-  .foot { text-align: center; font-size: 12px; letter-spacing: 2.5px; color: #555;
-          padding-top: 6px; border-top: 3px solid #161616; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f7f3e8;
+    color: #16130e;
+    padding: 26px 34px 22px;
+  }
+  .mast {
+    text-align: center;
+    border-bottom: 5px double #16130e;
+    padding-bottom: 10px;
+  }
+  .mast .flag {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #8c1d18;
+    font-weight: bold;
+  }
+  .mast h1 {
+    font-size: 66px;
+    line-height: 1;
+    letter-spacing: 1px;
+    font-weight: 900;
+    margin: 4px 0 6px;
+  }
+  .mast .strap {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #55503f;
+    text-transform: uppercase;
+  }
+  .dateline {
+    display: flex;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    border-bottom: 2px solid #16130e;
+    padding: 7px 2px;
+    margin-bottom: 14px;
+  }
+  .dateline .right { font-weight: normal; color: #55503f; }
+  .lead { border-bottom: 2px solid #16130e; padding-bottom: 13px; margin-bottom: 13px; }
+  .kicker {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8c1d18;
+    margin-bottom: 6px;
+  }
+  .lead h2 {
+    font-size: 40px;
+    line-height: 1.08;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .lead .deck {
+    font-size: 17px;
+    line-height: 1.4;
+    font-style: italic;
+    color: #3a352a;
+    margin-bottom: 9px;
+  }
+  .lead .body {
+    font-size: 14.5px;
+    line-height: 1.5;
+    column-count: 2;
+    column-gap: 26px;
+    text-align: justify;
+  }
+  .lead .body p { margin-bottom: 7px; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 26px;
+  }
+  .cell {
+    border-bottom: 1px solid #b9b29a;
+    padding: 9px 0 8px;
+  }
+  .cell h3 {
+    font-size: 19px;
+    line-height: 1.18;
+    font-weight: 800;
+    margin: 3px 0 4px;
+  }
+  .cell p {
+    font-size: 13px;
+    line-height: 1.42;
+    color: #33302a;
+  }
+  .cell .kicker { font-size: 10.5px; margin-bottom: 2px; }
+  .brief {
+    margin-top: 13px;
+    border-top: 3px solid #16130e;
+    border-bottom: 3px solid #16130e;
+    padding: 10px 2px;
+  }
+  .brief .kicker { margin-bottom: 5px; }
+  .brief p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #2b2822;
+  }
+  .brief b { color: #8c1d18; }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #6b6455;
+    padding-top: 8px;
+  }
 </style>
 </head>
 <body>
-<div class="sheet">
+  <header class="mast">
+    <div class="flag">Independent &middot; International &middot; Sunday Edition</div>
+    <h1>The Global Herald</h1>
+    <div class="strap">The day&rsquo;s world news &mdash; in one page</div>
+  </header>
 
-  <div class="nameplate">WORLD NEWS</div>
   <div class="dateline">
-    <span>THE WORLD IN ONE PAGE</span>
-    <strong>Sunday, 6 December 2026</strong>
-    <span>ONE DAY &middot; ONE PAGE</span>
+    <span>Sunday, 6 December 2026</span>
+    <span class="right">World News &nbsp;|&nbsp; No. 340 &nbsp;|&nbsp; One page</span>
   </div>
 
-  <section class="top">
-    <div class="words">
-      <div class="tag">FORT HOOD &middot; LEAD STORY</div>
-      <h1>US military executes Fort Hood shooter by firing squad</h1>
-      <p>Nidal Hasan is pronounced dead at 1:17 p.m. CT at Fort Hood, Texas, on
-      Saturday &mdash; the US Army&rsquo;s first execution in 65 years.</p>
-    </div>
-    <div class="art">
-      <svg viewBox="0 0 64 64" width="150" height="118" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round">
-        <path d="M14 54V14M14 20h30M14 34h22M14 48h26" stroke="#a81f18" />
-        <path d="M50 10v44" />
-        <path d="M44 16h12M44 28h12M44 40h12" />
-      </svg>
+  <section class="lead">
+    <div class="kicker">United States &middot; Fort Hood, Texas</div>
+    <h2>Army carries out first execution in 65 years as Fort Hood gunman dies by firing squad</h2>
+    <p class="deck">Nidal Hasan, who killed 13 people in the 2009 attack, was pronounced dead at 1:17 p.m. local time on Saturday.</p>
+    <div class="body">
+      <p>The United States military executed former army major Nidal Hasan by firing squad on Saturday at Fort Hood, Texas, the first execution carried out by the US Army in 65 years.</p>
+      <p>Hasan was pronounced dead at 1:17 p.m. Central Time. He was convicted of killing 13 people and wounding more than 30 in the 2009 shooting at the Texas base, one of the deadliest attacks on a US military installation.</p>
     </div>
   </section>
 
-  <section class="four">
-    <article class="item">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
-          <circle cx="32" cy="32" r="24" />
-          <path d="M14 32h36M32 8v48" stroke="#a81f18" />
-          <path d="M20 16c8 6 16 6 24 0M20 48c8-6 16-6 24 0" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">PAKISTAN</div>
-        <h2>Eight hostages die in attack on Reko Diq mine</h2>
-        <p>Militants attack Barrick&rsquo;s Reko Diq copper-gold mine in Balochistan;
-        eight hostages die, including an Australian and a South African. All the
-        gunmen are killed.</p>
-      </div>
+  <section class="grid">
+    <article class="cell">
+      <div class="kicker">Pakistan</div>
+      <h3>Eight hostages die as gunmen storm Barrick&rsquo;s Reko Diq mine</h3>
+      <p>Militants attacked the copper-and-gold mine in Balochistan; eight hostages were killed, including an Australian and a South African. All of the gunmen were killed.</p>
     </article>
-
-    <article class="item">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
-          <path d="M32 8c6 10 10 16 10 24a10 10 0 1 1-20 0c0-8 4-14 10-24z" stroke="#a81f18" />
-          <path d="M32 34c-2 4-2 8 0 12 2-4 2-8 0-12z" />
-          <path d="M12 52h40" stroke-width="3" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">CHINA</div>
-        <h2>Truck fire in Fujian tunnel kills 26</h2>
-        <p>A truck fire in an expressway tunnel in Fujian kills 26 people, most of
-        them passengers on a bus trapped behind the lorry.</p>
-      </div>
+    <article class="cell">
+      <div class="kicker">China</div>
+      <h3>Tunnel lorry fire kills 26 in Fujian</h3>
+      <p>A truck caught fire inside an expressway tunnel, killing 26 people &mdash; most of them passengers on a bus trapped behind the lorry.</p>
     </article>
-
-    <article class="item">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
-          <path d="M10 46l14-16 10 8 10-14 10 12" stroke="#a81f18" />
-          <path d="M8 52h48" stroke-width="3" />
-          <path d="M20 18l4 4M30 12l4 4M42 16l4 4" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">STRAIT OF HORMUZ</div>
-        <h2>US F-16 goes down near the Strait of Hormuz</h2>
-        <p>A US F-16 goes down near the Strait of Hormuz on Friday; the pilot ejects
-        near the Oman coast and is rescued by a US drone boat. The cause is under
-        investigation.</p>
-      </div>
+    <article class="cell">
+      <div class="kicker">Middle East</div>
+      <h3>US F-16 down near Hormuz; pilot rescued by drone boat</h3>
+      <p>The jet went down on Friday near the Strait of Hormuz. The pilot ejected near the Oman coast and was picked up by a US drone boat. The cause is under investigation.</p>
     </article>
-
-    <article class="item">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
-          <path d="M8 40c6-8 12 4 18-2s12 4 18-2 10 2 12-4" stroke="#a81f18" />
-          <path d="M8 48c6-8 12 4 18-2s12 4 18-2 10 2 12-4" />
-          <path d="M12 20l6 6M24 14l6 6M38 16l6 6" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">UKRAINE</div>
-        <h2>Over 600,000 Russian troops killed, says UK spy chief</h2>
-        <p>Britain&rsquo;s spy chief says more than 600,000 Russian troops have been
-        killed in Ukraine.</p>
-      </div>
+    <article class="cell">
+      <div class="kicker">Washington</div>
+      <h3>Trump names Waltz press secretary from 1 January</h3>
+      <p>President Trump has appointed UN ambassador Mike Waltz as White House press secretary, effective 1 January.</p>
+    </article>
+    <article class="cell">
+      <div class="kicker">Diplomacy</div>
+      <h3>Trump lands in China for summit with Xi and Putin</h3>
+      <p>The president arrived in China for a trilateral summit with Xi Jinping and Vladimir Putin.</p>
+    </article>
+    <article class="cell">
+      <div class="kicker">Ukraine War</div>
+      <h3>Over 600,000 Russian troops killed, says UK spy chief</h3>
+      <p>Britain&rsquo;s intelligence chief said more than 600,000 Russian troops have been killed in Ukraine.</p>
+    </article>
+    <article class="cell">
+      <div class="kicker">Lebanon</div>
+      <h3>Hezbollah vows open-ended protests as Beirut unrest hits day five</h3>
+      <p>Hezbollah pledged open-ended protests as unrest in Beirut entered a fifth day.</p>
+    </article>
+    <article class="cell">
+      <div class="kicker">Sport &middot; Football</div>
+      <h3>Brentford snatch late draw at Manchester City</h3>
+      <p>Igor Thiago struck an 88th-minute equaliser as Brentford held Manchester City to a 1&ndash;1 draw.</p>
     </article>
   </section>
 
-  <section class="band">
-    <div class="pic">
-      <svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#161616" stroke-width="2.4">
-        <circle cx="32" cy="32" r="26" />
-        <path d="M20 44c4-8 10-14 18-16 4-1 8-1 10 1" stroke="#a81f18" />
-        <path d="M30 22c2 4 2 8 0 12M38 20c2 4 2 8 0 12" stroke="#a81f18" />
-        <path d="M18 24l14 14M24 18l12 12" />
-      </svg>
-    </div>
-    <div>
-      <div class="tag">CHINA</div>
-      <h2>Trump arrives in China for summit with Xi and Putin</h2>
-      <p>Donald Trump arrives in China for a trilateral summit with Xi Jinping and
-      Vladimir Putin.</p>
-    </div>
+  <section class="brief">
+    <div class="kicker">In Brief</div>
+    <p><b>Bolton jailed:</b> former Trump adviser John Bolton was jailed for six months for mishandling classified material. &nbsp;<b>Missile test:</b> Reuters reports China tested satellite-based missile interception. &nbsp;<b>Bitcoin:</b> the cryptocurrency trades below $41,000, halved in a month on AI encryption fears. &nbsp;<b>F1:</b> Isack Hadjar claimed a maiden pole at the Abu Dhabi Grand Prix.</p>
   </section>
 
-  <section class="lower">
-    <div class="cell">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="50" height="50" fill="none" stroke="#161616" stroke-width="2.4">
-          <rect x="14" y="14" width="36" height="36" />
-          <rect x="24" y="24" width="16" height="16" stroke="#a81f18" />
-          <path d="M22 14V6M32 14V6M42 14V6M22 58v-8M32 58v-8M42 58v-8M14 22H6M14 32H6M14 42H6M58 22h-8M58 32h-8M58 42h-8" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">WASHINGTON</div>
-        <h2>Trump names Waltz as press secretary</h2>
-        <p>Donald Trump names UN ambassador Mike Waltz as White House press
-        secretary, effective 1 January.</p>
-      </div>
-    </div>
-    <div class="cell">
-      <div class="pic">
-        <svg viewBox="0 0 64 64" width="50" height="50" fill="none" stroke="#161616" stroke-width="2.4">
-          <path d="M32 10v34" stroke="#a81f18" />
-          <path d="M32 18c-8 0-12 6-12 12M32 18c8 0 12 6 12 12" />
-          <path d="M32 30c-8 0-12 6-12 12M32 30c8 0 12 6 12 12" />
-          <path d="M16 50h32" stroke-width="3" />
-        </svg>
-      </div>
-      <div>
-        <div class="tag">BEIRUT</div>
-        <h2>Hezbollah vows open-ended protests</h2>
-        <p>Hezbollah vows open-ended protests as unrest in Beirut enters a fifth
-        day.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="short">
-    <b>IN BRIEF</b> &mdash; <i>Washington:</i> ex-Trump adviser John Bolton is
-    jailed for six months for mishandling classified material.
-    &nbsp;&bull;&nbsp; <i>Space:</i> Reuters reports China tested satellite-based
-    missile interception.
-    &nbsp;&bull;&nbsp; <i>Markets:</i> Bitcoin trades below $41,000, halved in a
-    month on AI encryption fears.
-    &nbsp;&bull;&nbsp; <i>Football:</i> Brentford hold Manchester City 1-1 with an
-    88th-minute Igor Thiago equaliser.
-    &nbsp;&bull;&nbsp; <i>Formula 1:</i> Isack Hadjar claims a maiden pole at the
-    Abu Dhabi Grand Prix.
-  </section>
-
-  <footer class="foot">WORLD NEWS &middot; SUNDAY, 6 DECEMBER 2026 &middot; THE WORLD IN ONE PAGE</footer>
-
-</div>
+  <div class="foot">
+    <span>The Global Herald &mdash; Sunday, 6 December 2026</span>
+    <span>Compiled from verified wire and news reports</span>
+  </div>
 </body>
 </html>
